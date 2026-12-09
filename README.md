@@ -1,26 +1,45 @@
 # Genealogia Nobre
 
-Um guia prático para começar e conduzir um estudo de genealogia familiar com agentes de IA
-(**Claude Code, Codex, Gemini/Antigravity ou similares**), com método, fontes citadas,
-validação cruzada e privacidade.
+Um guia prático e modelo pronto para começar e conduzir um estudo de genealogia familiar com
+agentes de IA (**Claude Code, Codex, Gemini/Antigravity ou similares**), com método, fontes
+citadas, validação cruzada e privacidade.
 
 O guia foi destilado de um projeto de pesquisa real que evolui há meses com múltiplos agentes
 trabalhando juntos. Ele não traz dados de nenhuma família — só o método e as lições aprendidas.
 
-## Como usar
+## Como começar
 
-1. Crie uma pasta vazia para a sua pesquisa (por exemplo `~/genealogia`) e copie o
-   [`GUIA.md`](GUIA.md) para dentro dela.
-2. Abra o seu agente de IA nessa pasta (Claude Code, Codex, Gemini/Antigravity ou equivalente) e diga:
+O repositório já vem com [`AGENTS.md`](AGENTS.md), [`CLAUDE.md`](CLAUDE.md) e
+[`.gitignore`](.gitignore) prontos para inicialização automática. Escolha uma das duas formas:
 
-   > Leia o GUIA.md e siga a seção 11: faça a entrevista inicial comigo e monte o repositório.
+### Opção 1 — Recomendada (pelo GitHub, com um clique)
 
-3. O agente vai perguntar o que você já sabe da família, quais documentos você tem em casa e
-   qual é o seu objetivo. Depois cria a estrutura, as regras (`AGENTS.md`), o painel de pontas
-   abertas (`docs/STATUS.md`) e os primeiros registros de pesquisa.
+1. Clique em **Use this template → Create a new repository**.
+2. Dê um nome para a sua pesquisa (por exemplo `minha-genealogia`) e marque **Private**.
+   > ⚠️ **Não use Fork:** no GitHub, um fork de repositório público é sempre público.
+3. Clone o seu repositório privado, abra o seu agente de IA nessa pasta (Claude Code, Codex,
+   Gemini/Antigravity ou equivalente) e diga apenas:
+
+   > Vamos começar.
+
+### Opção 2 — Clonando direto na sua máquina
+
+```bash
+git clone https://github.com/fsnobre/genealogia-nobre.git minha-genealogia
+cd minha-genealogia
+```
+
+Abra o agente de IA nessa pasta e diga *"Vamos começar."*
+
+### O que acontece em seguida
+
+O agente lê [`AGENTS.md`](AGENTS.md) automaticamente, confere se o repositório está desvinculado
+deste modelo público e em modo privado, lê o [`GUIA.md`](GUIA.md), faz a entrevista inicial com
+você (uma pergunta por vez) e monta a estrutura completa — substituindo o `AGENTS.md` de
+inicialização pelas regras definitivas da sua pesquisa.
 
 O repositório da **sua** pesquisa deve ser **privado**. Os dados da família (imagens, GEDCOM,
-árvore, lotes) ficam fora do git, numa pasta com backup.
+árvore, lotes) ficam **fora do git**, numa pasta com backup.
 
 ## O que tem no guia
 

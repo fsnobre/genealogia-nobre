@@ -181,11 +181,14 @@ __pycache__/
 Se for preciso versionar alguma imagem de documentação (diagrama, por exemplo), use exceção
 explícita (`!docs/img/diagrama.png`), nunca remova a regra.
 
-### 3.4 Primeiro commit
+### 3.4 Primeiro commit e privacidade do repositório
 
-Crie o repositório como **privado**. Faça o commit da estrutura, do `AGENTS.md`, do
-`CLAUDE.md`, do `.gitignore`, do `docs/STATUS.md` inicial e deste guia. Confirme com `git status`
-que nenhum arquivo de dados entrou.
+- Confirme que o repositório da pesquisa é **privado** (nunca um fork de repositório público).
+- Se o usuário começou clonando diretamente `fsnobre/genealogia-nobre`, remova o remote `origin`
+  (`git remote remove origin`) antes de configurar o repositório privado próprio.
+- Faça o commit da estrutura, do `AGENTS.md` definitivo (substituindo o `AGENTS.md` de
+  inicialização), do `CLAUDE.md`, do `.gitignore`, do `docs/STATUS.md` inicial e do
+  `docs/GUIA-INICIAL.md`. Confirme com `git status` que nenhum arquivo de dados entrou.
 
 ---
 
@@ -548,13 +551,18 @@ Mantenha essas notas como **somente-leitura**; anotações manuais ficam em nota
 
 ## 11. Primeira tarefa do agente (checklist)
 
-- [ ] Fazer a entrevista da seção 2 e salvar `docs/ponto-de-partida.md`.
-- [ ] Criar o repositório privado com a estrutura da seção 3 e o `.gitignore`.
-- [ ] Escrever o `AGENTS.md` a partir das seções 0, 1, 4, 5, 7, 8, 9 e 10, adaptado às respostas
-      do usuário (idioma, agentes usados, ferramentas, onde fica o acervo, decisões de
-      privacidade com data).
-- [ ] Escrever `CLAUDE.md` importando `@AGENTS.md`.
-- [ ] Copiar este arquivo para `docs/GUIA-INICIAL.md`.
+- [ ] Conferir `git remote -v` e visibilidade: se `origin` ainda apontar para o modelo público
+      (`fsnobre/genealogia-nobre`), removê-lo; confirmar que o repositório remoto do usuário
+      (se existir) é **privado** e não um fork público.
+- [ ] Fazer a entrevista da seção 2 (uma pergunta por vez) e salvar `docs/ponto-de-partida.md`.
+- [ ] Garantir a estrutura da seção 3 e o `.gitignore` completo.
+- [ ] Substituir o `AGENTS.md` de inicialização pelo `AGENTS.md` definitivo a partir das seções
+      0, 1, 4, 5, 7, 8, 9 e 10, adaptado às respostas do usuário (idioma, agentes usados,
+      ferramentas, onde fica o acervo, decisões de privacidade com data).
+- [ ] Manter/escrever `CLAUDE.md` importando `@AGENTS.md` e atualizar `README.md` para o projeto
+      do usuário.
+- [ ] Copiar este arquivo para `docs/GUIA-INICIAL.md` (e remover `GUIA.md` da raiz se não for
+      mais necessário lá).
 - [ ] Criar a pasta do acervo fora do git (incluindo `06_transcricoes/`) e anotar os caminhos no
       `PROJECT_MAP.md`.
 - [ ] Ajudar a instalar o Gramps Desktop (ou Gramps Web privado) e criar a árvore com o usuário,
@@ -562,6 +570,6 @@ Mantenha essas notas como **somente-leitura**; anotações manuais ficam em nota
 - [ ] Fazer a primeira exportação de backup.
 - [ ] Criar o `docs/STATUS.md` inicial (pontas abertas e seção de elos frágeis) e abrir os três
       primeiros registros de pesquisa, priorizando a geração mais antiga ainda bem documentada.
-- [ ] Criar o diário do dia e o primeiro handoff; fazer o commit.
+- [ ] Criar o diário do dia e o primeiro handoff; conferir `git status` e fazer o commit.
 
 Bom trabalho. Devagar e com fonte vale mais que rápido e errado.
