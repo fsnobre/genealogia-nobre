@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="gen-bg" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#25735f"/>
+      <stop offset="55%" stop-color="#1d5c4c"/>
+      <stop offset="100%" stop-color="#0f332a"/>
+    </linearGradient>
+    <radialGradient id="gen-glow" cx="50%" cy="20%" r="72%">
+      <stop offset="0%" stop-color="#a7f3d0" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0f332a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gen-rim" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="gen-gold" x1="21" y1="34" x2="43" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#eab308"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#gen-bg)"/>
+  <rect width="64" height="64" rx="16" fill="url(#gen-glow)"/>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="none" stroke="url(#gen-rim)" stroke-width="1.5"/>
+  <!-- Outer grandparent fan ring (4 lineage colors from genealogy-site style.css) around (32, 46), r=21.5 -->
+  <path d="M10.6 44A21.5 21.5 0 0 1 16.0 30.8" fill="none" stroke="#e5cf94" stroke-width="12" stroke-linecap="butt"/>
+  <path d="M18.9 28.4A21.5 21.5 0 0 1 30.1 24.6" fill="none" stroke="#a6c8df" stroke-width="12" stroke-linecap="butt"/>
+  <path d="M33.9 24.6A21.5 21.5 0 0 1 45.1 28.4" fill="none" stroke="#e6b09f" stroke-width="12" stroke-linecap="butt"/>
+  <path d="M48.0 30.8A21.5 21.5 0 0 1 53.4 44" fill="none" stroke="#b8d5a4" stroke-width="12" stroke-linecap="butt"/>
+  <!-- Golden root hub (center of the fan) -->
+  <path d="M20.5 46a11.5 11.5 0 0 1 23 0Z" fill="url(#gen-gold)"/>
+  <path d="M13 46.5h38" stroke="#f4f5f1" stroke-opacity="0.38" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

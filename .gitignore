@@ -1,4 +1,6 @@
-# Dados genealógicos e mídia (nunca versionar)
+# A sua família: nunca vai para o GitHub
+minha-familia/
+copias-de-seguranca/
 *.ged
 *.gedcom
 *.gramps
@@ -12,16 +14,22 @@
 *.tiff
 *.pdf
 *.heic
+*.webp
+*.zip
 
-# Segredos, lotes e pastas locais de dados
+# As imagens inventadas do exemplo podem ir
+!exemplo/documentos/*.jpg
+!docs/img/*.png
+
+# O site gerado
+site/
+
+# Segredos
 .env
 *.token
 secrets/
-data/
-acervo/
-batch-*.yaml
-*.result.yaml
+.claude/settings.local.json
 
-# Python / ambiente
+# Python
 __pycache__/
 .venv/

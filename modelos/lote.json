@@ -1,0 +1,20 @@
+{
+ "lugares": {"+vila": {"nome": "Vila do Exemplo, Brasil"}},
+ "fontes": {"+livro": {"titulo": "Paróquia do Exemplo, livro de batismos 1", "autor": "Paróquia do Exemplo", "url": ""}},
+ "midias": {"+img": {"arquivo": "documentos/batismo-ana-1870.jpg", "descricao": "Batismo de Ana"}},
+ "citacoes": {
+  "+c1": {
+   "fonte": "+livro", "referencia": "folha 12, imagem 14", "data": "20/05/1870", "confianca": 4,
+   "prova": {"fonte": "original", "informante": "primario", "evidencia": "direta"},
+   "transcricao": "Aos vinte de maio…", "midias": ["+img"]
+  }
+ },
+ "pessoas": {
+  "+ana": {"nome": "Ana", "sobrenome": "do Exemplo", "sexo": "F", "citacoes": ["+c1"]},
+  "+pai": {"nome": "João", "sobrenome": "do Exemplo", "sexo": "M", "citacoes": ["+c1"]}
+ },
+ "familias": {"+f": {"pai": "+pai", "filhos": {"+ana": {"citacoes": ["+c1"]}}}},
+ "eventos": {
+  "+bat": {"tipo": "Batismo", "data": "20/05/1870", "lugar": "+vila", "pessoas": {"+ana": "principal"}, "citacoes": ["+c1"]}
+ }
+}

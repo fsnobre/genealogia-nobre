@@ -1,0 +1,1059 @@
+{
+ "formato": 1,
+ "titulo": "Família Serralva (exemplo fictício)",
+ "raizes": [
+  "I0001"
+ ],
+ "pessoas": {
+  "I0001": {
+   "nome": "Clara",
+   "sobrenome": "Ribafonte Serralva",
+   "sexo": "F",
+   "citacoes": [
+    "C0014"
+   ],
+   "vivo": true
+  },
+  "I0002": {
+   "nome": "Davi",
+   "sobrenome": "Ribafonte Serralva",
+   "sexo": "M",
+   "citacoes": [
+    "C0014"
+   ],
+   "vivo": true
+  },
+  "I0003": {
+   "nome": "Marcos",
+   "sobrenome": "Serralva",
+   "sexo": "M",
+   "citacoes": [
+    "C0014"
+   ],
+   "vivo": true
+  },
+  "I0004": {
+   "nome": "Helena",
+   "sobrenome": "Ribafonte",
+   "sexo": "F",
+   "citacoes": [
+    "C0014"
+   ],
+   "vivo": true
+  },
+  "I0005": {
+   "nome": "Otávio",
+   "sobrenome": "Serralva",
+   "sexo": "M",
+   "citacoes": [
+    "C0004"
+   ]
+  },
+  "I0006": {
+   "nome": "Lúcia",
+   "sobrenome": "Pedraluz",
+   "sexo": "F",
+   "citacoes": [
+    "C0014"
+   ]
+  },
+  "I0007": {
+   "nome": "Bento",
+   "sobrenome": "Ribafonte",
+   "sexo": "M",
+   "citacoes": [
+    "C0014"
+   ]
+  },
+  "I0008": {
+   "nome": "Iracema",
+   "sobrenome": "Valmorim",
+   "sexo": "F",
+   "citacoes": [
+    "C0008"
+   ]
+  },
+  "I0009": {
+   "nome": "Joaquim",
+   "sobrenome": "Serralva",
+   "sexo": "M",
+   "citacoes": [
+    "C0001",
+    "C0006"
+   ],
+   "notas": [
+    "Emigrou em 1921 e abriu um armazém em Vila Faz de Conta."
+   ]
+  },
+  "I0010": {
+   "nome": "Rosa",
+   "sobrenome": "Campoverde",
+   "sexo": "F",
+   "citacoes": [
+    "C0005"
+   ],
+   "outros_nomes": [
+    {
+     "nome": "Rosa",
+     "sobrenome": "Serralva",
+     "citacoes": [
+      "C0016"
+     ]
+    }
+   ]
+  },
+  "I0011": {
+   "nome": "Amadeu",
+   "sobrenome": "Pedraluz",
+   "sexo": "M",
+   "citacoes": [
+    "C0014"
+   ]
+  },
+  "I0012": {
+   "nome": "Zulmira",
+   "sobrenome": "Fontenova",
+   "sexo": "F",
+   "citacoes": [
+    "C0014"
+   ]
+  },
+  "I0013": {
+   "nome": "Firmino",
+   "sobrenome": "Ribafonte",
+   "sexo": "M",
+   "citacoes": [
+    "C0015"
+   ]
+  },
+  "I0014": {
+   "nome": "Celeste",
+   "sobrenome": "Moinhavel",
+   "sexo": "F",
+   "citacoes": [
+    "C0015"
+   ]
+  },
+  "I0015": {
+   "nome": "Josefa",
+   "sobrenome": "Valmorim",
+   "sexo": "F",
+   "citacoes": [
+    "C0008"
+   ]
+  },
+  "I0016": {
+   "nome": "Manuel",
+   "sobrenome": "Serralva",
+   "sexo": "M",
+   "citacoes": [
+    "C0002",
+    "C0001"
+   ],
+   "outros_nomes": [
+    {
+     "nome": "Manoel",
+     "sobrenome": "Serralva",
+     "citacoes": [
+      "C0001"
+     ]
+    }
+   ]
+  },
+  "I0017": {
+   "nome": "Ana",
+   "sobrenome": "do Carmo",
+   "sexo": "F",
+   "citacoes": [
+    "C0002",
+    "C0001"
+   ],
+   "notas": [
+    "Exposta (criança deixada aos cuidados da paróquia) e criada na freguesia."
+   ]
+  },
+  "I0018": {
+   "nome": "Teodoro",
+   "sobrenome": "Campoverde",
+   "sexo": "M",
+   "citacoes": [
+    "C0005",
+    "C0004"
+   ]
+  },
+  "I0019": {
+   "nome": "Maria Rita",
+   "sobrenome": "",
+   "sexo": "F",
+   "citacoes": [
+    "C0005",
+    "C0004"
+   ]
+  },
+  "I0020": {
+   "nome": "Vicente",
+   "sobrenome": "Ribafonte",
+   "sexo": "M",
+   "citacoes": [
+    "C0015"
+   ]
+  },
+  "I0021": {
+   "nome": "Francisca",
+   "sobrenome": "Belarmonte",
+   "sexo": "F",
+   "citacoes": [
+    "C0015"
+   ]
+  },
+  "I0022": {
+   "nome": "António",
+   "sobrenome": "Serralva",
+   "sexo": "M",
+   "citacoes": [
+    "C0002",
+    "C0003"
+   ]
+  },
+  "I0023": {
+   "nome": "Teresa",
+   "sobrenome": "Vidalonga",
+   "sexo": "F",
+   "citacoes": [
+    "C0002",
+    "C0003"
+   ]
+  },
+  "I0024": {
+   "nome": "Tomás",
+   "sobrenome": "Serralva",
+   "sexo": "M",
+   "citacoes": [
+    "C0001"
+   ],
+   "notas": [
+    "Padrinho de Joaquim em 1898, onde é chamado tio do batizado."
+   ]
+  },
+  "I0025": {
+   "nome": "Beatriz",
+   "sobrenome": "Serralva",
+   "sexo": "F",
+   "citacoes": [
+    "C0014"
+   ],
+   "vivo": true
+  }
+ },
+ "familias": {
+  "F0001": {
+   "filhos": {
+    "I0001": {
+     "citacoes": [
+      "C0009"
+     ]
+    },
+    "I0002": {
+     "citacoes": [
+      "C0010"
+     ]
+    }
+   },
+   "pai": "I0003",
+   "mae": "I0004"
+  },
+  "F0002": {
+   "filhos": {
+    "I0003": {
+     "citacoes": [
+      "C0011"
+     ]
+    },
+    "I0025": {
+     "citacoes": [
+      "C0014"
+     ]
+    }
+   },
+   "pai": "I0005",
+   "mae": "I0006"
+  },
+  "F0003": {
+   "filhos": {
+    "I0004": {
+     "citacoes": [
+      "C0012"
+     ]
+    }
+   },
+   "pai": "I0007",
+   "mae": "I0008"
+  },
+  "F0004": {
+   "filhos": {
+    "I0005": {
+     "citacoes": [
+      "C0004",
+      "C0007"
+     ]
+    }
+   },
+   "pai": "I0009",
+   "mae": "I0010"
+  },
+  "F0005": {
+   "filhos": {
+    "I0006": {
+     "citacoes": [
+      "C0013"
+     ]
+    }
+   },
+   "pai": "I0011",
+   "mae": "I0012"
+  },
+  "F0006": {
+   "filhos": {
+    "I0007": {
+     "citacoes": [
+      "C0015"
+     ]
+    }
+   },
+   "pai": "I0013",
+   "mae": "I0014"
+  },
+  "F0007": {
+   "filhos": {
+    "I0008": {
+     "citacoes": [
+      "C0008"
+     ]
+    }
+   },
+   "mae": "I0015"
+  },
+  "F0008": {
+   "filhos": {
+    "I0009": {
+     "citacoes": [
+      "C0001",
+      "C0005"
+     ]
+    }
+   },
+   "pai": "I0016",
+   "mae": "I0017"
+  },
+  "F0009": {
+   "filhos": {
+    "I0010": {
+     "citacoes": [
+      "C0005",
+      "C0016"
+     ]
+    }
+   },
+   "pai": "I0018",
+   "mae": "I0019"
+  },
+  "F0010": {
+   "filhos": {
+    "I0013": {
+     "citacoes": [
+      "C0015"
+     ]
+    }
+   },
+   "pai": "I0020",
+   "mae": "I0021"
+  },
+  "F0011": {
+   "filhos": {
+    "I0016": {
+     "citacoes": [
+      "C0002",
+      "C0003"
+     ]
+    },
+    "I0024": {
+     "citacoes": [
+      "C0001"
+     ]
+    }
+   },
+   "pai": "I0022",
+   "mae": "I0023"
+  }
+ },
+ "eventos": {
+  "E0001": {
+   "tipo": "Nascimento",
+   "data": "1996",
+   "citacoes": [
+    "C0014"
+   ],
+   "lugar": "P0003",
+   "pessoas": {
+    "I0001": "principal"
+   }
+  },
+  "E0002": {
+   "tipo": "Nascimento",
+   "data": "1999",
+   "citacoes": [
+    "C0014"
+   ],
+   "lugar": "P0003",
+   "pessoas": {
+    "I0002": "principal"
+   }
+  },
+  "E0003": {
+   "tipo": "Nascimento",
+   "data": "1965",
+   "citacoes": [
+    "C0014"
+   ],
+   "lugar": "P0002",
+   "pessoas": {
+    "I0003": "principal"
+   }
+  },
+  "E0004": {
+   "tipo": "Nascimento",
+   "data": "1970",
+   "citacoes": [
+    "C0014"
+   ],
+   "lugar": "P0002",
+   "pessoas": {
+    "I0025": "principal"
+   }
+  },
+  "E0005": {
+   "tipo": "Nascimento",
+   "data": "1968",
+   "citacoes": [
+    "C0014"
+   ],
+   "lugar": "P0003",
+   "pessoas": {
+    "I0004": "principal"
+   }
+  },
+  "E0006": {
+   "tipo": "Nascimento",
+   "data": "07/03/1932",
+   "citacoes": [
+    "C0004"
+   ],
+   "lugar": "P0002",
+   "pessoas": {
+    "I0005": "principal"
+   }
+  },
+  "E0007": {
+   "tipo": "Nascimento",
+   "data": "c. 1937",
+   "citacoes": [
+    "C0014"
+   ],
+   "lugar": "P0004",
+   "pessoas": {
+    "I0006": "principal"
+   }
+  },
+  "E0008": {
+   "tipo": "Nascimento",
+   "data": "1935",
+   "citacoes": [
+    "C0014"
+   ],
+   "lugar": "P0003",
+   "pessoas": {
+    "I0007": "principal"
+   }
+  },
+  "E0009": {
+   "tipo": "Nascimento",
+   "data": "30/05/1940",
+   "citacoes": [
+    "C0008"
+   ],
+   "lugar": "P0003",
+   "pessoas": {
+    "I0008": "principal"
+   }
+  },
+  "E0010": {
+   "tipo": "Nascimento",
+   "data": "04/10/1898",
+   "citacoes": [
+    "C0001"
+   ],
+   "lugar": "P0001",
+   "pessoas": {
+    "I0009": "principal"
+   }
+  },
+  "E0011": {
+   "tipo": "Nascimento",
+   "data": "c. 1905",
+   "citacoes": [
+    "C0005"
+   ],
+   "lugar": "P0002",
+   "pessoas": {
+    "I0010": "principal"
+   }
+  },
+  "E0012": {
+   "tipo": "Nascimento",
+   "data": "c. 1909",
+   "citacoes": [
+    "C0014"
+   ],
+   "lugar": "P0004",
+   "pessoas": {
+    "I0011": "principal"
+   }
+  },
+  "E0013": {
+   "tipo": "Nascimento",
+   "data": "1901",
+   "citacoes": [
+    "C0015"
+   ],
+   "pessoas": {
+    "I0013": "principal"
+   }
+  },
+  "E0014": {
+   "tipo": "Nascimento",
+   "data": "31/05/1868",
+   "citacoes": [
+    "C0003"
+   ],
+   "lugar": "P0001",
+   "pessoas": {
+    "I0016": "principal"
+   }
+  },
+  "E0015": {
+   "tipo": "Nascimento",
+   "data": "c. 1873",
+   "citacoes": [
+    "C0002"
+   ],
+   "lugar": "P0001",
+   "pessoas": {
+    "I0017": "principal"
+   }
+  },
+  "E0016": {
+   "tipo": "Nascimento",
+   "data": "1870",
+   "citacoes": [
+    "C0015"
+   ],
+   "pessoas": {
+    "I0020": "principal"
+   }
+  },
+  "E0017": {
+   "tipo": "Batismo",
+   "data": "23/10/1898",
+   "citacoes": [
+    "C0001"
+   ],
+   "lugar": "P0001",
+   "pessoas": {
+    "I0009": "principal",
+    "I0024": "Padrinho"
+   }
+  },
+  "E0018": {
+   "tipo": "Batismo",
+   "data": "14/06/1868",
+   "citacoes": [
+    "C0003"
+   ],
+   "lugar": "P0001",
+   "pessoas": {
+    "I0016": "principal"
+   }
+  },
+  "E0019": {
+   "tipo": "Óbito",
+   "data": "2004",
+   "citacoes": [
+    "C0014"
+   ],
+   "lugar": "P0002",
+   "pessoas": {
+    "I0005": "principal"
+   }
+  },
+  "E0020": {
+   "tipo": "Óbito",
+   "data": "2015",
+   "citacoes": [
+    "C0013"
+   ],
+   "lugar": "P0002",
+   "pessoas": {
+    "I0006": "principal"
+   }
+  },
+  "E0021": {
+   "tipo": "Óbito",
+   "data": "2010",
+   "citacoes": [
+    "C0014"
+   ],
+   "lugar": "P0003",
+   "pessoas": {
+    "I0007": "principal"
+   }
+  },
+  "E0022": {
+   "tipo": "Óbito",
+   "data": "2019",
+   "citacoes": [
+    "C0014"
+   ],
+   "lugar": "P0003",
+   "pessoas": {
+    "I0008": "principal"
+   }
+  },
+  "E0023": {
+   "tipo": "Óbito",
+   "data": "15/11/1969",
+   "citacoes": [
+    "C0007"
+   ],
+   "lugar": "P0002",
+   "pessoas": {
+    "I0009": "principal"
+   }
+  },
+  "E0024": {
+   "tipo": "Óbito",
+   "data": "03/08/1980",
+   "citacoes": [
+    "C0016"
+   ],
+   "lugar": "P0002",
+   "pessoas": {
+    "I0010": "principal"
+   }
+  },
+  "E0025": {
+   "tipo": "Óbito",
+   "data": "1958",
+   "citacoes": [
+    "C0015"
+   ],
+   "pessoas": {
+    "I0013": "principal"
+   }
+  },
+  "E0026": {
+   "tipo": "Óbito",
+   "data": "depois de 1898",
+   "citacoes": [
+    "C0001"
+   ],
+   "pessoas": {
+    "I0016": "principal"
+   }
+  },
+  "E0027": {
+   "tipo": "Casamento",
+   "data": "12/02/1895",
+   "citacoes": [
+    "C0002"
+   ],
+   "lugar": "P0001",
+   "familia": "F0008",
+   "pessoas": {
+    "I0024": "Testemunha"
+   }
+  },
+  "E0028": {
+   "tipo": "Casamento",
+   "data": "30/07/1929",
+   "citacoes": [
+    "C0005"
+   ],
+   "lugar": "P0002",
+   "familia": "F0004"
+  },
+  "E0029": {
+   "tipo": "Casamento",
+   "data": "1962",
+   "citacoes": [
+    "C0014"
+   ],
+   "lugar": "P0002",
+   "familia": "F0002"
+  },
+  "E0030": {
+   "tipo": "Casamento",
+   "data": "c. 1965",
+   "citacoes": [
+    "C0014"
+   ],
+   "lugar": "P0003",
+   "familia": "F0003"
+  },
+  "E0031": {
+   "tipo": "Imigração",
+   "data": "19/09/1921",
+   "citacoes": [
+    "C0006"
+   ],
+   "lugar": "P0003",
+   "descricao": "Vapor Miragem",
+   "pessoas": {
+    "I0009": "principal"
+   }
+  },
+  "E0032": {
+   "tipo": "Ocupação",
+   "data": "1932",
+   "citacoes": [
+    "C0004"
+   ],
+   "lugar": "P0002",
+   "descricao": "Comerciante",
+   "pessoas": {
+    "I0009": "principal"
+   }
+  },
+  "E0033": {
+   "tipo": "Ocupação",
+   "data": "1940",
+   "citacoes": [
+    "C0008"
+   ],
+   "lugar": "P0003",
+   "descricao": "Costureira",
+   "pessoas": {
+    "I0015": "principal"
+   }
+  }
+ },
+ "lugares": {
+  "P0001": {
+   "nome": "Santa Invenção do Monte, Portugal (fictício)",
+   "lat": 40.42,
+   "long": -7.95,
+   "fonte_coordenadas": "Inventadas: o lugar não existe."
+  },
+  "P0002": {
+   "nome": "Vila Faz de Conta, Brasil (fictício)",
+   "lat": -20.35,
+   "long": -45.1,
+   "fonte_coordenadas": "Inventadas: o lugar não existe."
+  },
+  "P0003": {
+   "nome": "Porto Imaginário, Brasil (fictício)",
+   "lat": -22.6,
+   "long": -47.4,
+   "fonte_coordenadas": "Inventadas: o lugar não existe."
+  },
+  "P0004": {
+   "nome": "São Nunca da Serra, Brasil (fictício)",
+   "lat": -18.9,
+   "long": -47.6,
+   "fonte_coordenadas": "Inventadas: o lugar não existe."
+  }
+ },
+ "fontes": {
+  "S0001": {
+   "titulo": "Paróquia de Santa Invenção do Monte, livro de batismos 9",
+   "autor": "Paróquia fictícia",
+   "publicacao": "Arquivo Imaginário"
+  },
+  "S0002": {
+   "titulo": "Paróquia de Santa Invenção do Monte, livro de casamentos 4",
+   "autor": "Paróquia fictícia",
+   "publicacao": "Arquivo Imaginário"
+  },
+  "S0003": {
+   "titulo": "Registro civil de Vila Faz de Conta, nascimentos",
+   "autor": "Cartório fictício"
+  },
+  "S0004": {
+   "titulo": "Registro civil de Porto Imaginário, nascimentos",
+   "autor": "Cartório fictício"
+  },
+  "S0005": {
+   "titulo": "Paróquia de Vila Faz de Conta, casamentos 2",
+   "autor": "Paróquia fictícia"
+  },
+  "S0006": {
+   "titulo": "Lista de desembarque do vapor Miragem",
+   "autor": "Porto fictício",
+   "publicacao": "Relação de imigrantes, 1921"
+  },
+  "S0007": {
+   "titulo": "Jornal «O Fantasioso»",
+   "autor": "Vila Faz de Conta"
+  },
+  "S0008": {
+   "titulo": "Relato de Beatriz Serralva",
+   "autor": "Entrevista à família"
+  },
+  "S0009": {
+   "titulo": "Árvore on-line «Família Ribafonte e parentes»",
+   "autor": "Usuário fictício"
+  },
+  "S0010": {
+   "titulo": "Registro civil de Vila Faz de Conta, óbitos",
+   "autor": "Cartório fictício"
+  },
+  "S0011": {
+   "titulo": "Certidões da família, registro civil (nascimentos)",
+   "autor": "Cartórios fictícios"
+  }
+ },
+ "citacoes": {
+  "C0001": {
+   "fonte": "S0001",
+   "referencia": "folha 31, imagem 34",
+   "data": "23/10/1898",
+   "confianca": 4,
+   "prova": {
+    "fonte": "original",
+    "informante": "primario",
+    "evidencia": "direta"
+   },
+   "transcricao": "Aos vinte e tres dias do mez de outubro de mil oito centos noventa e oito, nesta igreja de Santa Invenção do Monte, baptizei solemnemente um individuo do sexo masculino a quem dei o nome de Joaquim, que nasceu no dia quatro do dito mez, filho legitimo de Manoel Serralva, lavrador, e de Anna do Carmo, naturaes desta freguezia. Neto paterno de Antonio Serralva e Thereza Vidalonga, e materno de avós incognitos. Foi padrinho Thomaz Serralva, solteiro, tio do baptizado, e madrinha Rita Vidalonga, viuva. E para constar lavrei este assento, que assigno. O parocho, Bento Imaginario.",
+   "midias": [
+    "O0001"
+   ]
+  },
+  "C0002": {
+   "fonte": "S0002",
+   "referencia": "folha 12, imagem 14",
+   "data": "12/02/1895",
+   "confianca": 3,
+   "prova": {
+    "fonte": "original",
+    "informante": "secundario",
+    "evidencia": "direta"
+   },
+   "transcricao": "Aos doze de fevereiro de mil oito centos noventa e cinco, na igreja de Santa Invenção do Monte, compareceram os nubentes Manoel Serralva, de vinte e seis annos, solteiro, lavrador, filho legitimo de Antonio Serralva e de Thereza Vidalonga, e Anna do Carmo, de vinte e dois annos, exposta, creada nesta freguezia, os quaes recebi por marido e mulher. Foram testemunhas Thomaz Serralva, lavrador, e Simão Vidalonga, moleiro. O parocho, Bento Imaginario.",
+   "midias": [
+    "O0002"
+   ]
+  },
+  "C0003": {
+   "fonte": "S0001",
+   "referencia": "livro anterior (7), folha 88",
+   "data": "14/06/1868",
+   "confianca": 2,
+   "prova": {
+    "fonte": "original",
+    "informante": "primario",
+    "evidencia": "indireta"
+   },
+   "transcricao": "Manoel, filho legitimo de Antonio Serralva e de Thereza Vidalonga, nasceu a trinta e um de maio de mil oito centos sessenta e oito.",
+   "observacao": "Há outro Manuel Serralva, batizado em 1871, filho de outro António. A escolha está explicada na conclusão sobre os pais de Manuel."
+  },
+  "C0004": {
+   "fonte": "S0003",
+   "referencia": "livro 6, folha 40, termo 77",
+   "data": "09/03/1932",
+   "confianca": 4,
+   "prova": {
+    "fonte": "original",
+    "informante": "primario",
+    "evidencia": "direta"
+   },
+   "transcricao": "Aos nove dias do mez de março de mil novecentos e trinta e dois, nesta Vila Faz de Conta, compareceu Joaquim Serralva, portuguez, commerciante, e declarou que no dia sete do corrente, às cinco horas, em sua casa à rua do Meio, nasceu uma criança do sexo masculino, a quem deu o nome de Otavio, filho legitimo delle declarante e de Rosa Campoverde, brasileira. Avós paternos Manoel Serralva e Anna do Carmo; maternos Theodoro Campoverde e Maria Rita.",
+   "midias": [
+    "O0003"
+   ]
+  },
+  "C0005": {
+   "fonte": "S0005",
+   "referencia": "folha 71",
+   "data": "30/07/1929",
+   "confianca": 3,
+   "prova": {
+    "fonte": "original",
+    "informante": "secundario",
+    "evidencia": "direta"
+   },
+   "transcricao": "Aos trinta de julho de mil novecentos e vinte e nove, em Vila Faz de Conta, receberam-se em matrimonio Joaquim Serralva, de trinta annos, natural de Portugal, filho de Manoel Serralva e Anna do Carmo, e Rosa Campoverde, de vinte e quatro annos, natural desta vila, filha de Theodoro Campoverde e de Maria Rita."
+  },
+  "C0006": {
+   "fonte": "S0006",
+   "referencia": "linha 118",
+   "data": "19/09/1921",
+   "confianca": 3,
+   "prova": {
+    "fonte": "original",
+    "informante": "secundario",
+    "evidencia": "direta"
+   },
+   "transcricao": "SERRALVA, Joaquim, 22 annos, solteiro, portuguez, lavrador, sabe ler. Procedencia: Santa Invenção. Destino: Vila Faz de Conta.",
+   "midias": [
+    "O0004"
+   ]
+  },
+  "C0007": {
+   "fonte": "S0007",
+   "referencia": "ano 14, número 702, página 3",
+   "data": "18/11/1969",
+   "confianca": 2,
+   "prova": {
+    "fonte": "autoral",
+    "informante": "desconhecido",
+    "evidencia": "direta"
+   },
+   "transcricao": "Faleceu no dia 15 o comerciante Joaquim Serralva, aos 71 anos, natural de Portugal. Deixa viúva d. Rosa e o filho Otávio.",
+   "midias": [
+    "O0005"
+   ]
+  },
+  "C0008": {
+   "fonte": "S0004",
+   "referencia": "livro 11, folha 5, termo 9",
+   "data": "02/06/1940",
+   "confianca": 4,
+   "prova": {
+    "fonte": "original",
+    "informante": "primario",
+    "evidencia": "direta"
+   },
+   "transcricao": "Aos dois de junho de mil novecentos e quarenta, em Porto Imaginário, compareceu Josefa Valmorim, solteira, costureira, e declarou que no dia trinta de maio nasceu uma criança do sexo feminino, de nome Iracema, filha natural da declarante.",
+   "midias": [
+    "O0006"
+   ]
+  },
+  "C0009": {
+   "fonte": "S0011",
+   "referencia": "certidão de Clara",
+   "data": "1996",
+   "confianca": 4,
+   "prova": {
+    "fonte": "original",
+    "informante": "primario",
+    "evidencia": "direta"
+   }
+  },
+  "C0010": {
+   "fonte": "S0011",
+   "referencia": "certidão de Davi",
+   "data": "1999",
+   "confianca": 4,
+   "prova": {
+    "fonte": "original",
+    "informante": "primario",
+    "evidencia": "direta"
+   }
+  },
+  "C0011": {
+   "fonte": "S0011",
+   "referencia": "certidão de Marcos",
+   "data": "1965",
+   "confianca": 4,
+   "prova": {
+    "fonte": "original",
+    "informante": "primario",
+    "evidencia": "direta"
+   }
+  },
+  "C0012": {
+   "fonte": "S0011",
+   "referencia": "certidão de Helena",
+   "data": "1968",
+   "confianca": 4,
+   "prova": {
+    "fonte": "original",
+    "informante": "primario",
+    "evidencia": "direta"
+   }
+  },
+  "C0013": {
+   "fonte": "S0010",
+   "referencia": "livro 31, folha 90",
+   "data": "2015",
+   "confianca": 3,
+   "prova": {
+    "fonte": "original",
+    "informante": "secundario",
+    "evidencia": "direta"
+   },
+   "transcricao": "Lúcia Pedraluz Serralva, viúva, filha de Amadeu Pedraluz e de Zulmira Fontenova. Declarante: Beatriz Serralva, filha."
+  },
+  "C0014": {
+   "fonte": "S0008",
+   "referencia": "conversa gravada",
+   "data": "10/01/2026",
+   "confianca": 2,
+   "prova": {
+    "fonte": "autoral",
+    "informante": "secundario",
+    "evidencia": "direta"
+   },
+   "observacao": "Beatriz conta o que ouviu do pai, Otávio."
+  },
+  "C0015": {
+   "fonte": "S0009",
+   "referencia": "sem indicar documento",
+   "data": "",
+   "confianca": 1,
+   "prova": {
+    "fonte": "arvore",
+    "informante": "desconhecido",
+    "evidencia": "direta"
+   },
+   "observacao": "Incerto: a árvore não cita documento."
+  },
+  "C0016": {
+   "fonte": "S0010",
+   "referencia": "livro 9, folha 2",
+   "data": "04/08/1980",
+   "confianca": 3,
+   "prova": {
+    "fonte": "original",
+    "informante": "secundario",
+    "evidencia": "direta"
+   },
+   "transcricao": "Rosa Serralva, viúva, de setenta e cinco anos, filha de Teodoro Campoverde e de Maria Rita. Declarante: Otávio Serralva, filho."
+  }
+ },
+ "midias": {
+  "O0001": {
+   "arquivo": "documentos/batismo-joaquim-1898.jpg",
+   "descricao": "Batismo de Joaquim Serralva, 1898"
+  },
+  "O0002": {
+   "arquivo": "documentos/casamento-manuel-ana-1895.jpg",
+   "descricao": "Casamento de Manuel e Ana, 1895"
+  },
+  "O0003": {
+   "arquivo": "documentos/nascimento-otavio-1932.jpg",
+   "descricao": "Nascimento de Otávio Serralva, 1932"
+  },
+  "O0004": {
+   "arquivo": "documentos/desembarque-miragem-1921.jpg",
+   "descricao": "Lista de desembarque do vapor Miragem, 1921"
+  },
+  "O0005": {
+   "arquivo": "documentos/jornal-joaquim-1969.jpg",
+   "descricao": "Notícia da morte de Joaquim Serralva, 1969"
+  },
+  "O0006": {
+   "arquivo": "documentos/nascimento-iracema-1940.jpg",
+   "descricao": "Nascimento de Iracema Valmorim, 1940"
+  }
+ }
+}

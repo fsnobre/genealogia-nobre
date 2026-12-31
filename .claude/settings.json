@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python ferramentas/arvore.py:*)",
+      "Bash(python3 ferramentas/arvore.py:*)",
+      "Bash(py -3 ferramentas/arvore.py:*)",
+      "Bash(python ferramentas/grafias.py:*)",
+      "Bash(python3 ferramentas/grafias.py:*)",
+      "Bash(py -3 ferramentas/grafias.py:*)",
+      "Bash(python ferramentas/datas.py:*)",
+      "Bash(python3 ferramentas/datas.py:*)",
+      "Bash(py -3 ferramentas/datas.py:*)"
+    ],
+    "deny": [
+      "Bash(tailscale funnel:*)"
+    ]
+  }
+}

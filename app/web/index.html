@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR" data-app="genealogy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Árvore da família</title>
+<link rel="icon" href="favicon.svg?v=3527ae15" type="image/svg+xml">
+<link rel="stylesheet" href="atelier.css">
+<link rel="stylesheet" href="style.css">
+<script src="atelier.js"></script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+<header>
+  <button type="button" id="menu" aria-expanded="false" aria-controls="lateral"><i aria-hidden="true"></i><span class="oculto">Menu, em </span><span id="onde">Leque</span></button>
+  <div id="lateral">
+  <nav id="secoes" aria-label="Seções">
+    <a data-view="leque" href="#/leque">Leque</a>
+    <a data-view="arvore" href="#/arvore">Árvore</a>
+    <a data-view="geracoes" href="#/geracoes">Gerações</a>
+    <a data-view="vidas" href="#/vidas">Vidas</a>
+    <a data-view="tempo" href="#/tempo">Tempo</a>
+    <a data-view="mapa" href="#/mapa">Mapa</a>
+    <a data-view="documentos" href="#/documentos">Documentos</a>
+    <button type="button" id="mais" aria-expanded="false" aria-controls="outras">Mais</button>
+    <div id="outras">
+      <a data-view="historias" href="#/historias">Histórias</a>
+      <a data-view="curiosidades" href="#/curiosidades">Curiosidades</a>
+      <a data-view="lugares" href="#/lugares">Lugares</a>
+      <a data-view="parentesco" href="#/parentesco">Parentesco</a>
+      <a data-view="hoje" href="#/hoje">Hoje</a>
+      <a data-view="pesquisa" href="#/pesquisa">Pesquisa</a>
+      <a data-view="imprimir" href="#/imprimir">Imprimir</a>
+    </div>
+  </nav>
+  <div id="escolhas">
+    <div class="centro"><label for="centro">Centro</label>
+      <input id="centro" type="search" placeholder="digite um nome" aria-label="Pessoa no centro" autocomplete="off">
+      <ul class="achados" aria-label="Pessoas para o centro" hidden></ul></div>
+    <label id="ger">Gerações <select name="geracoes"></select></label>
+    <button type="button" id="linha-do-tempo" aria-pressed="false">Linha do tempo</button>
+  </div>
+  </div>
+  <div class="search" role="search">
+    <input id="q" type="search" placeholder="Buscar" aria-label="Buscar pessoas, lugares, documentos e histórias" autocomplete="off"
+           role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <ul id="hits" role="listbox" aria-label="Resultados da busca" hidden></ul>
+  </div>
+  <button type="button" id="opcoes" aria-expanded="true">Opções</button>
+  <button type="button" class="at-theme-btn" data-at-theme-toggle aria-label="Alternar tema">◐</button>
+</header>
+<div id="layout">
+  <main id="main" tabindex="-1"><p class="empty">Carregando…</p></main>
+  <aside id="panel" aria-label="Pessoa" hidden></aside>
+</div>
+<dialog id="viewer" aria-label="Documento"></dialog>
+<datalist id="pessoas"></datalist>
+<noscript>Este site precisa de JavaScript.</noscript>
+</body>
+</html>

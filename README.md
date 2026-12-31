@@ -1,59 +1,79 @@
-# Genealogia Nobre
+# Genealogia em casa
 
-Um guia prático e modelo pronto para começar e conduzir um estudo de genealogia familiar com
-agentes de IA (**Claude Code, Codex, Gemini/Antigravity ou similares**), com método, fontes
-citadas, validação cruzada e privacidade.
+Um kit para pesquisar a história da sua família com a ajuda do Claude. **Não é preciso saber programar.**
+Você conversa em português; ele lê documentos antigos, organiza as provas, anota o que falta e monta um site
+da família que abre só no seu computador.
 
-O guia foi destilado de um projeto de pesquisa real que evolui há meses com múltiplos agentes
-trabalhando juntos. Ele não traz dados de nenhuma família — só o método e as lições aprendidas.
+Tudo fica numa pasta só. Funciona no Windows, no Mac e no Linux.
+
+![O leque da família de exemplo](docs/img/leque.png)
+
+*A família das imagens é inventada: pessoas, lugares e documentos.*
 
 ## Como começar
 
-O repositório já vem com [`AGENTS.md`](AGENTS.md), [`CLAUDE.md`](CLAUDE.md) e
-[`.gitignore`](.gitignore) prontos para inicialização automática. Escolha uma das duas formas:
+Você precisa de um computador, internet e uma assinatura paga do Claude.
 
-### Opção 1 — Recomendada (pelo GitHub, com um clique)
+1. **Baixe o kit.** Nesta página, clique no botão verde **Code** e depois em **Download ZIP**. Não é preciso ter
+   conta no GitHub.
+2. **Descompacte** numa pasta fácil de achar, como `Documentos\Genealogia`. No Windows: botão direito no arquivo,
+   **Extrair tudo**.
+3. **Instale o aplicativo do Claude** ([claude.com/download](https://claude.com/download)) e entre na sua conta.
+4. No aplicativo, abra a aba **Code**, escolha **Local** e abra a pasta que você descompactou.
+5. Escreva: **Vamos começar.**
 
-1. Clique em **Use this template → Create a new repository**.
-2. Dê um nome para a sua pesquisa (por exemplo `minha-genealogia`) e marque **Private**.
-   > ⚠️ **Não use Fork:** no GitHub, um fork de repositório público é sempre público.
-3. Clone o seu repositório privado, abra o seu agente de IA nessa pasta (Claude Code, Codex,
-   Gemini/Antigravity ou equivalente) e diga apenas:
+O Claude faz algumas perguntas, prepara a pasta e traz o que você já tem, inclusive a árvore do FamilySearch.
+O passo a passo com mais detalhes está em [Instalação](docs/INSTALACAO.md).
 
-   > Vamos começar.
+## O que dizer ao Claude
 
-### Opção 2 — Clonando direto na sua máquina
-
-```bash
-git clone https://github.com/fsnobre/genealogia-nobre.git minha-genealogia
-cd minha-genealogia
-```
-
-Abra o agente de IA nessa pasta e diga *"Vamos começar."*
-
-### O que acontece em seguida
-
-O agente lê [`AGENTS.md`](AGENTS.md) automaticamente, confere se o repositório está desvinculado
-deste modelo público e em modo privado, lê o [`GUIA.md`](GUIA.md), faz a entrevista inicial com
-você (uma pergunta por vez) e monta a estrutura completa — substituindo o `AGENTS.md` de
-inicialização pelas regras definitivas da sua pesquisa.
-
-O repositório da **sua** pesquisa deve ser **privado**. Os dados da família (imagens, GEDCOM,
-árvore, lotes) ficam **fora do git**, numa pasta com backup.
-
-## O que tem no guia
-
-| Seção | Assunto |
+| Você quer | Diga, por exemplo |
 |---|---|
-| 0 | Princípios: fato só do original, identidade por relações, incerteza explícita, validação cruzada |
-| 1 | Arquitetura: árvore (Gramps), acervo de pesquisa, cache de livros e repositório separados |
-| 2 | Entrevista inicial |
-| 3 | Estrutura do repositório e do acervo, `.gitignore` |
-| 4 | Privacidade (LGPD), fronteira de saída e limites de raspagem |
-| 5 | Condução da pesquisa: ordem, registros, leitura de manuscritos, política de transcrição, citação e validação cruzada |
-| 6 | Fontes por origem: Brasil, Portugal, Itália, Espanha, Alemanha, Japão, Oriente Médio |
-| 7 | Continuidade entre sessões: `PROJECT_MAP.md`, `STATUS.md` (pontas abertas e elos frágeis), diário e handoffs |
-| 8 | Gravar na árvore com segurança: lotes verificados, mídia, mapa, cronologia gerada e espelhamento |
-| 9 | Ferramentas, transcrição em lote com subagentes paralelos e eficiência de contexto |
-| 10 | O que nunca fazer |
-| 11 | Checklist da primeira tarefa |
+| Trazer a árvore do FamilySearch | «Minha árvore está no FamilySearch. Como trago para cá?» |
+| Ler um documento | «Pus uma certidão na pasta entrada. O que ela diz?» |
+| Saber o que fazer agora | «Qual é a próxima pesquisa que vale mais a pena?» |
+| Achar um antepassado | «Quero descobrir os pais do meu bisavô José.» |
+| Conferir se algo está certo | «Que provas temos de que Ana é filha de João?» |
+| Ver a árvore | «Abra o site da família.» |
+| Desfazer | «Desfaça a última mudança.» |
+| Guardar uma cópia | «Faça uma cópia de segurança.» |
+
+## O site
+
+Mostra a árvore em leque, em gerações e em linha do tempo, os documentos com a transcrição ao lado, um mapa dos
+lugares, histórias e o que ainda falta pesquisar. Para conhecê-lo, dê dois cliques em `ABRIR-EXEMPLO`
+ou peça ao Claude: «Abra o site de exemplo.» Quando a sua árvore existir, use `ABRIR-ARVORE`. Na primeira vez ele precisa do
+Python, um programa gratuito que o Claude ajuda a instalar.
+
+| Pesquisa | Mapa |
+|---|---|
+| ![Página de pesquisa](docs/img/pesquisa.png) | ![Mapa](docs/img/mapa.png) |
+
+## Onde ficam as suas coisas
+
+| Pasta | O que tem |
+|---|---|
+| `minha-familia/` | **Tudo o que é seu**: a árvore, os documentos, as notas. Só aparece depois de começar |
+| `minha-familia/entrada/` | Onde você põe arquivos para o Claude ver |
+| `copias-de-seguranca/` | As cópias em ZIP |
+| o resto | O kit, que você não precisa abrir |
+
+Guarde de vez em quando uma cópia de segurança **fora do computador**, num pendrive ou na sua nuvem.
+
+## Privacidade
+
+- O site abre só no seu computador. Ninguém de fora vê o endereço.
+- O que você pede para o Claude ler **é enviado à Anthropic**, a empresa que o faz, para ele poder responder. Se isso
+  incomodar num documento de alguém vivo, não o ponha na pasta. Em Configurações, na parte de privacidade, você
+  escolhe se as conversas podem ser usadas para treinar modelos.
+- O Claude não põe dados de pessoas vivas em sites, e não copia CPF, RG ou passaporte para as notas.
+- Esta página do GitHub é pública. Nunca envie a sua pasta `minha-familia` para cá.
+
+## Para saber mais
+
+- [Trazer a árvore do FamilySearch](docs/FAMILYSEARCH.md)
+- [O método](GUIA.md): como se decide que algo é verdade
+- [Pesquisar no Brasil](docs/PESQUISA_BRASIL.md) e [em Portugal](docs/PESQUISA_PORTUGAL.md)
+- [Extras opcionais](docs/EXTRAS.md): ver no celular, Obsidian, Gramps
+- [Formato da árvore](docs/FORMATO_DA_ARVORE.md), para quem programa
+- [Créditos](docs/CREDITOS.md)
