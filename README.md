@@ -35,13 +35,15 @@ O passo a passo com mais detalhes está em [Instalação](docs/INSTALACAO.md).
 | Achar um antepassado | «Quero descobrir os pais do meu bisavô José.» |
 | Conferir se algo está certo | «Que provas temos de que Ana é filha de João?» |
 | Ver a árvore | «Abra o site da família.» |
+| Fazer um quadro para a parede | «Quero imprimir a árvore em A2. Como faço?» |
 | Desfazer | «Desfaça a última mudança.» |
 | Guardar uma cópia | «Faça uma cópia de segurança.» |
 
 ## O site
 
 Mostra a árvore em leque, em gerações e em linha do tempo, os documentos com a transcrição ao lado, um mapa dos
-lugares, histórias e o que ainda falta pesquisar. Para conhecê-lo, dê dois cliques em `ABRIR-EXEMPLO`
+lugares, histórias e o que ainda falta pesquisar. Também desenha a árvore como quadro de parede, na **Tapeçaria** e no
+**Pomar** (veja [Extras](docs/EXTRAS.md#imprimir-ou-mandar-para-a-família)). Para conhecê-lo, dê dois cliques em `ABRIR-EXEMPLO`
 ou peça ao Claude: «Abra o site de exemplo.» Quando a sua árvore existir, use `ABRIR-ARVORE`. Na primeira vez ele precisa do
 Python, um programa gratuito que o Claude ajuda a instalar.
 

@@ -7,6 +7,8 @@
   [`genealogia-pt`](https://github.com/TomasVSantos/genealogia-pt), licença MIT.
 - O contorno dos mapas vem do [Natural Earth](https://www.naturalearthdata.com), em domínio público.
 - As tabelas de municípios e distritos vêm do [IBGE](https://www.ibge.gov.br).
+- As letras da Tapeçaria e do Pomar são [TeX Gyre](https://www.gust.org.pl/projects/e-foundry/tex-gyre) Pagella e Chorus, do
+  GUST, e [Lato](https://www.latofonts.com), de Łukasz Dziedzic. As licenças estão em `app/web/fontes/`.
 - O método segue o [Genealogical Proof Standard](https://bcgcertification.org/ethics-standards/) e a classificação de
   fontes de Elizabeth Shown Mills, *Evidence Explained*.
 

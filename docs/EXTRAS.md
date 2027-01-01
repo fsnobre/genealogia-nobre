@@ -21,6 +21,17 @@ pessoas vivas.
 
 A página **Imprimir** do site gera folhas que podem ser salvas em PDF. Confira se há pessoas vivas antes de mandar.
 
+Para um quadro de parede, há duas páginas no menu **Mais**, do tamanho A3 até 3 × 2 m:
+
+- **Tapeçaria:** os antepassados de uma pessoa, com cara de tapeçaria antiga. Fruto dourado quer dizer que a linha continua
+  acima.
+- **Pomar:** cada pessoa é um fruto, com uma cor por ramo. Mostra os antepassados de uma pessoa ou os descendentes de um
+  casal, até 8 gerações. Ponto amarelo: a linha continua. Borda tracejada: a pessoa já aparece em outro galho.
+
+O desenho leva de alguns segundos a cerca de um minuto, conforme o número de pessoas. **Imprimir ou salvar PDF** já usa o
+papel escolhido; **Baixar SVG** gera um arquivo que não perde qualidade ao ser ampliado. Quem talvez esteja vivo
+aparece só com o primeiro nome, a não ser que você escolha «nome e datas». Mesmo assim, releia o desenho antes de mandar.
+
 ## Ler as notas no Obsidian
 
 As notas são textos simples em `minha-familia/notas/`. No [Obsidian](https://obsidian.md), escolha «Abrir pasta como cofre»

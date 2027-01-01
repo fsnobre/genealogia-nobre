@@ -396,11 +396,15 @@ main.texto-corrido { overflow: auto; }
 .papel a { color: inherit; text-decoration: none; } .papel.deitado h1 { text-align: center; } .pe { margin-top: 16px; font-size: 12px; color: var(--suave); }
 .sosa li { display: grid; grid-template-columns: 64px 1fr; gap: 10px; padding: 4px 0; border-top: 1px solid var(--linha); overflow-wrap: anywhere; } .sosa small { display: block; }
 .fontes-papel { font-size: 13px; } .fontes-papel li { margin-top: 4px; overflow-wrap: anywhere; }
+@font-face { font-family: 'TeX Gyre Pagella'; src: url(fontes/texgyrepagella-regular.otf); } @font-face { font-family: 'TeX Gyre Chorus'; src: url(fontes/texgyrechorus-mediumitalic.otf); } @font-face { font-family: 'TeX Gyre Pagella'; font-weight: 700; src: url(fontes/texgyrepagella-bold.otf); } @font-face { font-family: 'Lato'; font-weight: 600; src: url(fontes/lato-semibold.ttf); }
+.tapete { width: min(100% - 32px, 150vh); max-height: 85vh; margin: 0 auto 32px; overflow: auto; cursor: zoom-in; } .tapete.perto { cursor: zoom-out; }
+.tapete svg { display: block; width: 100%; height: auto; } .tapete.perto svg { width: 350%; }
 @page { margin: 12mm; }
 @media print {
   html, body, #layout, main { display: block !important; height: auto !important; overflow: visible !important; background: #fff !important; }
   header, #panel, .skip, .preparo, .abas, .filtros, .rodape, .regua, dialog { display: none !important; }
   .papel { max-width: none; margin: 0; padding: 0; box-shadow: none; } * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .tapete { margin: 0; max-height: none; overflow: hidden; } .tapete svg, .tapete.perto svg { width: 100%; height: 100%; }
   .papel li, .papel dl > div { break-inside: avoid; } .papel h2 { break-after: avoid; }
   .papel.deitado { display: flex; flex-direction: column; } .papel.deitado .pe { margin: 4px 0 0; }
   .papel.deitado svg { width: 100%; } .papel.a4.deitado svg { height: 148mm; } .papel.a3.deitado svg { height: 232mm; } .papel.a2.deitado svg { height: 345mm; } .papel.a1.deitado svg { height: 510mm; }

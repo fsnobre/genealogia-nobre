@@ -28,7 +28,8 @@ PRECISA = ('PIL', 'pypdfium2')
 # Tabela própria: no Windows o registro às vezes diz que .js é texto, e o navegador se recusa a rodar.
 TIPOS = {'.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
          '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.jpg': 'image/jpeg',
-         '.png': 'image/png', '.tif': 'image/tiff', '.pdf': 'application/pdf', '.txt': 'text/plain; charset=utf-8'}
+         '.png': 'image/png', '.tif': 'image/tiff', '.pdf': 'application/pdf', '.txt': 'text/plain; charset=utf-8',
+         '.otf': 'font/otf', '.ttf': 'font/ttf'}
 PORTA = 8765
 
 

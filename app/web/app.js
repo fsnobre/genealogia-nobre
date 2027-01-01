@@ -17,15 +17,17 @@ import { stories } from './historias.js';
 import { curiosities } from './curiosidades.js';
 import { today, news } from './hoje.js';
 import { print } from './imprimir.js';
+import { tapestryPage } from './tapecaria.js';
+import { orchardPage } from './pomar.js';
 import { trail } from './trilha.js';
 
 const $ = id => document.getElementById(id);
 const main = $('main'), side = $('panel'), dlg = $('viewer'), q = $('q'), hits = $('hits');
 const phone = matchMedia('(max-width: 700px)'), narrow = matchMedia('(max-width: 1180px)'); // narrow: menu lateral
-const state = { base: null, drawn: null, root: null, depth: 6, chosen: false, fan: null, turnNo: 0, list: [], person: null, year: null, proof: false, ruler: null };
+const state = { base: null, drawn: null, root: null, depth: 99, chosen: false, fan: null, turnNo: 0, list: [], person: null, year: null, proof: false, ruler: null };
 const menu = $('menu'), nav = $('secoes'), drawerBox = $('lateral'), opts = $('opcoes');
 const QUERY = { documentos: gallery, tempo: timeline, mapa: map };
-const PAGES = { pesquisa: research, lugares: place, parentesco: kinship, historias: stories, curiosidades: curiosities, hoje: today, imprimir: print }; // páginas de texto, sem desenho nem centro
+const PAGES = { pesquisa: research, lugares: place, parentesco: kinship, historias: stories, curiosidades: curiosities, hoje: today, imprimir: print, tapecaria: tapestryPage, pomar: orchardPage }; // páginas de texto, sem desenho nem centro
 
 // -- menu lateral (telas estreitas) e opções da tela ----------------------------------
 function drawer(open) {

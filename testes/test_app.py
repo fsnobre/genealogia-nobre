@@ -1,12 +1,14 @@
 """Testes sem rede, com uma árvore fictícia: python -m unittest discover -s testes"""
 import json
 from pathlib import Path
+import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
 
 RAIZ = Path(__file__).resolve().parents[1]
-sys.path[:0] = [str(RAIZ / 'app'), str(RAIZ / 'ferramentas')]
+sys.path[:0] = [str(RAIZ), str(RAIZ / 'app'), str(RAIZ / 'ferramentas')]
 import gerar as build  # noqa: E402
 import pesquisa  # noqa: E402
 import proximos  # noqa: E402
@@ -301,6 +303,23 @@ class Proximos(unittest.TestCase):
         self.assertEqual([(x['titulo'], x['abre'], x['parte']) for x in out], [('I0006; I0007', 4, 0.5)])
 
 
+class Quadros(unittest.TestCase):
+    WEB = RAIZ / 'app' / 'web'
+
+    def test_every_web_file_can_be_served(self):
+        import abrir
+        licencas = {'.txt'}
+        for p in self.WEB.rglob('*'):
+            if p.is_file():
+                self.assertIn(p.suffix, set(abrir.TIPOS) | licencas, p.name)
+
+    def test_fonts_used_exist(self):
+        import re
+        for p in [self.WEB / 'style.css', *self.WEB.glob('*-worker.js'), self.WEB / 'quadro.js']:
+            for nome in re.findall(r"[a-z-]+\.(?:otf|ttf)", p.read_text(encoding='utf-8')):
+                self.assertTrue((self.WEB / 'fontes' / nome).is_file(), (p.name, nome))
+
+
 class SemLugar(unittest.TestCase):
 
     def test_review_counts_every_event_and_writes_nothing(self):
@@ -309,6 +328,18 @@ class SemLugar(unittest.TestCase):
         r = semlugar.review(data, build.show_date, build.LABELS)
         self.assertEqual((r['total'], r['sem_sugestao'], len(r['eventos'])), (2, 2, 0))   # E4 e E6; E1 tem lugar, E9 é _UPD
         self.assertEqual(json.dumps(data, sort_keys=True), before)
+
+
+class Vivos(unittest.TestCase):
+    @unittest.skipUnless(shutil.which('node'), 'precisa do Node')
+    def test_unknown_dates_count_as_living_until_ruled_out(self):
+        """A mãe sem datas de quem nasceu em 1935 pode ter nascido até 1923; a de 1900, só até 1888."""
+        code = (RAIZ / 'app' / 'web' / 'vivos.js').read_text(encoding='utf-8') + """
+const p = (an, mae, ao = null) => ({ an, ao, obito: '', pais: mae ? { mae } : null });
+const alive = living({ A: p(1935, 'B', 2010), B: p(null), C: p(1900, 'D', 1980), D: p(null), E: p(null), F: p(1990) }, 2027);
+console.log(['A', 'B', 'C', 'D', 'E', 'F'].filter(alive).join(''));"""
+        r = subprocess.run(['node', '--input-type=module'], input=code, capture_output=True, encoding='utf-8')
+        self.assertEqual((r.stdout.strip(), r.stderr), ('BEF', ''))
 
 
 if __name__ == '__main__':
